@@ -1,0 +1,36 @@
+
+body{
+    background:#eef2f7;
+}
+
+
+.game-card{
+    width:100%;
+    max-width:420px;
+}
+
+
+.banner{
+    height:180px;
+    object-fit:cover;
+}
+
+
+#gameArea{
+    display:none;
+}
+
+
+#message{
+    min-height:25px;
+}
+
+
+button{
+    transition:.3s;
+}
+
+
+button:hover{
+    transform:translateY(-2px);
+}
